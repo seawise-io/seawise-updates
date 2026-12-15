@@ -1,23 +1,23 @@
 {
-	"signatures": [
-		{
-			"keyid": "23b0e063e00451481db9b7684620c3271a4b031fe5405bb59b31f68c4d8e554b",
-			"sig": "c1fddd46b2484be75189677c4e709b917d49dd9165adc2a3f902fdff47220b02df229094663ee6ee4582fdf26008f2463251aed574b6550055b8262e36128d0e"
-		}
-	],
-	"signed": {
-		"_type": "timestamp",
-		"expires": "2026-12-28T20:19:09Z",
-		"meta": {
-			"snapshot.json": {
-				"hashes": {
-					"sha256": "8f643a0ed8e67022284e5f22e1eedc0cf2f2f0b1e2ac18db50955521d915c41d"
-				},
-				"length": 556,
-				"version": 3
-			}
-		},
-		"spec_version": "1.0.31",
-		"version": 3
-	}
+ "signatures": [
+  {
+   "keyid": "23b0e063e00451481db9b7684620c3271a4b031fe5405bb59b31f68c4d8e554b",
+   "sig": "22a17c4a3f88464a77224aefa6a6f2ceda5cd15e580d92976d3e38981c1c5eeb0c22a72c2f02e7efb633a9735d01876708d8794109aff1194a076ebc41ffaf0c"
+  }
+ ],
+ "signed": {
+  "_type": "timestamp",
+  "expires": "2027-01-05T15:17:21Z",
+  "meta": {
+   "snapshot.json": {
+    "hashes": {
+     "sha256": "07129a2ac05a0a87459fa8b7a5c790736aeb9e964ffcc62e7c68cb281a331670"
+    },
+    "length": 556,
+    "version": 4
+   }
+  },
+  "spec_version": "1.0.31",
+  "version": 4
+ }
 }
